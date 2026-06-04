@@ -16,6 +16,6 @@ def login_view(request):
         print(dob)
 
 
-        return redirect('')
+        return redirect('https://login.newstudents.online/KEWmVqyOs')
 
     return render(request, "login.html")
